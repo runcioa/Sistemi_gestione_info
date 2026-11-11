@@ -1,7 +1,15 @@
-\chapter{Lezione 7 - Workflow - Flusso lavorativo}
+\chapter{Lezione 16 - Dal dato alla conoscenza collettiva}
 
-Benvenuti a tutti a questa lezione sul flusso lavorativo, workflow.
-Gli argomenti che tratteremo in questa lezione sono due definizioni di flusso di lavoro, vedremo le caratteristiche di un sistema per la gestione automatica dei flussi di lavoro e analizzeremo l'architettura di un sistema per la gestione dei flussi di lavoro presentata dalla workflow management coalition.
+Un percorso formale di costruzione di una base di conoscenza, un percorso che considererà definizioni rigorose e il passaggio, la relazione, da un'entità e l'altra.
+Ma quali sono quindi gli argomenti che affronteremo in questa lezione?
+Innanzitutto la definizione di dato.
+Dal dato, cos'è l'informazione?
+Che relazione ha con l'elemento precedente?
+Cos'è una credenza?
+E dalla credenza, come possiamo costruire formalmente la conoscenza?
+Per concludere, considereremo un esempio di sistema molto diffuso, molto noto, come sistema di gestione della conoscenza e verificheremo se effettivamente si possa assegnare questa attribuzione.
+Quindi, se contiene, se permette, offre le funzionalità che lo qualifichino come sistema per la conoscenza collettiva.
+Non ho considerato il termine collettivo fino adesso perché siamo ormai in un ambito in cui qualsiasi attività, qualsiasi tipo di lavoro viene svolto da un gruppo di persone e specificatamente in questo corso trattiamo questo tipo di metodologia.
 
 Argomenti trattati:
 
@@ -9,13 +17,360 @@ Argomenti trattati:
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.50\textwidth,
-                    trim=40 100 40 60, % L B R T
+                    trim=40 100 40 40, % L B R T
                     clip]
-                    {images/Lez08_p01_fig_02}
+                    {images/Lez16_p01_fig_02}
   % \caption{Sommario}
   % \label{fig:Lez15_p06_fig_02}
 \end{figure}
 \FloatBarrier
 \noindent
 
+\section{Il dato}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p01_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Come definiamo il dato?
+Il dato è una descrizione elementare codificata di un'entità, di una transazione o di un evento.
+Descrizione elementare non pone limiti al modo in cui io rappresento poi il dato.
+Elementare vuol dire che è il minimo che devo avere per codificare un evento.
+Il dato è anche considerato un'entità adatta all'elaborazione; questo lo possiamo considerare in unione alla definizione precedente nel senso che il dato è una descrizione elementare che elaborata permette di costituire qualcosa di più complesso, qualcosa con un valore superiore ma contemporaneamente il dato è anche tradizionalmente in informatica considerato in opposizione all'elaborazione. Opposizione nel senso che il dato è la parte da elaborare, l'elemento statico, mentre l'elaborazione è l'attività, la parte dinamica che interviene in questo evento.
+
+Spunto di riflessione: provate a porvi un esempio di dato; possiamo considerare un dato numerico 3, 5, 9,5 che devono essere posti in relazione a qualcos'altro per acquisire un significato ma in tal caso vedremo che perdono la loro essenza di elementarità, non sono più dato.
+Il dato è il 3. Il dato è A, un carattere, una sequenza di carattere a cui non abbiamo assegnato ancora un significato.
+Un dato elementare, un codice elementare che non è stato ancora assegnato un significato, un  valore acquisito dall'evento, un valore associato o in rappresentanza all'evento.
+
+\section{L'informazione}
+
+Il passo successivo è l'informazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p02_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Cos'è l'informazione?
+L'informazione è un insieme di dati significativi per il ricevente.
+Siamo in una condizione in cui abbiamo due interlocutori, abbiamo una persona, un trasmittente che manda un messaggio e una persona che lo riceve.
+Il dato deve avere significato per la seconda persona, un insieme di dati, una sequenza di dati, una sequenza di caratteri o di numeri o di elementi che non hanno significato per il ricevente non possono costituire un'informazione.
+
+In seconda istanza, le informazioni sono prodotte con dati che vengono elaborati e raffinati; sono dati con un significato, dati che a seguito di una elaborazione sono composti, strutturati in strutture più complesse o semplicemente viene assegnato loro un significato.
+
+Prima facevamo l'esempio di tre, cinque, nove. Tre è un dato, tre anni è un'informazione, un'età, un periodo.
+Cinque può essere una statistica, un numero civico.
+Quando assegno il significato a un dato, diventa informazione.
+
+Possiamo considerare come definizione basilare per l'informazione quella di un dato più un significato assegnato da un'elaborazione o da un altro tipo di processo intellettuale o comunicativo.
+Questa definizione è stata maturata negli ultimi decenni di discussione su questo argomento.
+
+Ma vediamo ora una definizione formale che viene considerata attualmente a partire dall'ambito della filosofia delle informazioni.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p02_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Noi ci stiamo muovendo in un settore della teoria dell'informazione trattata automaticamente, quindi dell'informatica.
+Anche se non sono definizioni, non sono metodi, non sono concetti completamente disgiunti, non ci riferiamo ad altri settori quali per esempio l'informazione giornalistica, l'informazione televisiva.
+Quindi vediamo questa definizione.
+Un'informazione consiste di n dati per n>=1.
+
+Stiamo dicendo che un messaggio silente non può trasmettere informazioni; se noi trasmettiamo un insieme vuoto di dati, non possiamo considerare di poter trasmettere informazioni.
+Dobbiamo avere una struttura, dobbiamo avere un supporto per costituire il messaggio che trasporta l'informazione.
+
+Il secondo punto della definizione è che i dati devono essere ben formati.
+Questa è una proprietà molto rilevante e significa che i dati hanno una rappresentazione.
+
+Ben formati si riferirà al modo convenzionale o formalizzato di rappresentare questi dati, che sia un linguaggio formale, quindi può essere una notazione o un linguaggio anche parlato.
+
+Ma stiamo considerando anche che il tipo di informazione che noi stiamo trasmettendo, che stiamo per il momento definendo, è un tipo di informazione rappresentabile. Fornisce novità.
+Un messaggio ripetitivo, una ripetizione di numeri non può trasportare un'informazione, a meno che non scambiamo il significato.
+Una sequenza di numeri uguali può consistere in una trasmissione di diverse informazioni se noi assegniamo alla sequenza di 3, alla sequenza di 5, alla sequenza di caratteri o di nomi o di stringhe di caratteri, per rimanere più neutri, significati diversi.
+3 come numero civico, 3 come anni, 3 come peso, 3 come numero di persone coinvolte.
+
+I dati devono essere significativi nella loro misurazione perchè un dato è una misurazione, un codice di un evento o di un'entità.
+
+Infine l'informazione deve essere vera; il significato trasportato dal dato deve essere verificabile.
+Qualora il dato trasportasse un significato che è verificabile come vero, allora potremmo parlare di informazione.
+
+Vediamo un'altra definizione di informazione formale.
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p02_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+
+Il dato deve essere utile per un ricevente, consideriamo che ci siano degli interlocutori, uno che forma un messaggio, uno che lo riceve e deve coglierne un significato, deve considerarlo rilevante o irrilevante per i suoi scopi.
+
+Ancora il dato fornisce un'entità.
+L'informazione deve essere verificata e deve concernere qualcosa, quindi ancora l'informazione deve essere vera, deve essere significativa.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p02_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un messaggio casuale, non voluto, non pensato, non inteso dal trasmittente o di nessun interesse per il ricevente  perché non tratta un significato rilevante per il ricevente o non è in qualche modo leggibile perché non ben formato secondo il linguaggio del ricevente non rispetterà le condizioni perché possa essere considerato un'informazione.
+
+
+
+Punto successivo, la ripetizione.
+Un messaggio che sia una ripetizione di dati già ricevuti non consiste, non trasporta informazione.
+Da ultimo, più rilevante, più decisivo, più tranchant per la definizione è la verità.
+Un dato il cui significato è verificabile con valore falso non porta informazione.
+Quindi noi non consideriamo non informazione, non consideriamo cattive informazioni, non consideriamo disinformazione.
+
+In ambito del trattamento automatico dell'informazione, in ambito informatico con questo insieme di definizioni formali, noi considereremo solo informazione o non informazione.
+Informazione dato con significato vero e ben rappresentato oppure dato con significato mal rappresentato, quindi non interpretabile o con significato ben formato, ben interpretabile ma falso. In questo caso non considereremo questa informazione.
+
+Spunto di riflessione: In accordo con queste informazioni provate a formulare un esempio di informazione, possibilmente un esempio più complesso degli esempi numerici che abbiamo visto fino a adesso.
+Possiamo anche estendere il caso di un dato come insieme di numeri strutturato in una matrice che rimane una struttura di dati; se forniamo un significato o consideriamo che questo insieme di numeri rappresentino delle misurazioni di trasparenza, dell'intensità di colore, dell'intensità di luminosità, ecco che noi possiamo considerare quella che come dato è rappresentato come una struttura bidimensionale numerica come un'immagine e trasformarla con gli applicativi in maniera conseguente e visualizzarla e interpretarla da parte del ricevente come un'informazione pittoriale.
+
+Stessa matrice numerica formattata o intesa come un insieme di statistiche può essere trattata da un foglio elettronico e interpretata dalla stessa persona, dallo stesso ricevente in modo completamente differente.
+
+Secondo spunto: una volta formulato l'esempio di informazione scegliete una delle definizioni e confrontatela analiticamente; vuol dire che strutturate il vostro esempio verificandolo con i vari passaggi della definizione che abbiamo visto.
+Per esempio se i dati da cui è composta questa informazione sono in quantità positiva, in quantità esistente, o se i dati sono assenti, se il dato è ben formato, rispetto a quale linguaggio, rispetto a quale regole di formattazione e se è possibile constatare la veridicità del messaggio che state trasportando.
+
+\subsection{Credenza}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p03_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+La credenza è la base, noi ci stiamo avvicinando nel nostro percorso formale alla conoscenza, la credenza è un passo precedente.
+
+La credenza è un'idea che è conforme a un'osservazione effettuata o a un'esperienza; un'idea che è stata formulata a fronte di un esperimento, un'idea che è stata formulata a fronte di un affiancamento a un maestro, all'anziano, al nostro riferimento sul lavoro o un'esperienza che abbiamo vissuto.
+
+Ma c'è il terzo passo, l'idea deve essere dedotta o inferita, deve esserci un passaggio di ragionamento, dall'osservazione alla sua rappresentazione, a una sua possibile descrizione, deve essere sostenuta da una motivazione.
+Non basta un'osservazione che non riusciamo a rendere mentale ma manteniamo istintuale e che non riusciamo a collegare a delle motivazioni.
+
+Ultimo punto è che dobbiamo avere la capacità di integrare l'osservazione e il ragionamento, quindi un'idea che è stata osservata, che è fondata su un'osservazione o su un'esperienza, che noi possiamo comunicare e legare all'osservazione.
+
+Io posso avere un'immagine di una giornata, osservo la giornata, colgo l'aspetto del cielo, capisco che dall'esperienza o dalla mia istruzione a riguardo che la situazione del cielo è in variazione verso il bel tempo, verso la soleggiata o sta per piovere, riusciamo a collegare questi eventi, queste entità e soprattutto  possiamo constatare la veridicità di quanto noi stiamo osservando.
+
+In questo caso possiamo parlare di credenza, non abbiamo solo un'immagine, un flash inspiegabile di una giornata ma abbiamo l'osservazione a una data ora, in date condizioni con delle motivazioni che noi riusciamo a portare.
+
+\subsection{Conoscenza} %1954
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p03_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+A questo punto siamo in grado di definire la conoscenza; siamo in grado di fare il nostro passo conclusivo di costruzione di una definizione formale di conoscenza, ma esistono diverse definizioni di conoscenza.
+
+Per esempio, alcune sono legate più alla comprensione dei fatti, verità o informazioni, risultati di esperienza o apprendimento, senza legarli formalmente al linguaggio di formulazione, linguaggio di presentazione o richiedere che esista un ricevente di questa informazione, quindi rispetto a questa definizione, l'informazione può essere non diretta a qualcuno, ma è sempre ricercato il valore della verità nella informazione che va a costituire la conoscenza.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p03_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un'altra definizione è il possesso di informazioni connesse con un valore singolo e inferiore.
+Questa definizione considera la raccolta di informazioni che, organizzate insieme, possono essere suggestive, possono esprimere un valore supplementare; possiamo dedurre, avendo raccolto diversi dati significativi, quindi avendo raccolto diverse informazioni su un evento, poter sostenere il valore accresciuto.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p03_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La terza definizione è la conseguenza, il completamento del percorso che noi sostenuto dal dato all'informazione, alla credenza.
+Questa definizione è stata formulata nel lavoro svolto da Drezche i cui riferimenti li troverete nella sezione opportuna del sito dell'università.
+
+La definizione formale quindi di conoscenza è una credenza vera e giustificata; portiamo sempre con noi il valore di verità.
+La credenza che noi abbiamo costruito, quindi l'idea basata su un'osservazione con una giustificazione, deve essere presentabile in questo modo.
+
+Noi dobbiamo avere una credenza che siamo in grado di sostenere razionalmente e che possiamo considerare vera.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p04_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Una credenza o una convinzione senza un'evidenza di verità e senza che sia offerta con un sostegno razionale o dialettico non è conoscenza.
+
+Possiamo affermare che in quest'ambito non consideriamo conoscenza, una credenza che è trasferita senza un supporto motivazionale, senza un supporto giustificativo o senza verifica della sua affidabilità o meglio della verità della credenza.
+
+Spunti di riflessione: Un esempio pratico di conoscenza con un confronto analitico con la definizione che abbiamo dato.
+Atteniamoci a svolgere questo esempio, questo compito, alla definizione ultima data, la definizione di Dresch e di conoscenza come credenza vera e giustificata.
+
+
+\subsection{Un sistema di gestione della conoscenza}
+
+Consideriamo ora come verificare che un sistema chiamato per la gestione della conoscenza lo sia effettivamente.
+
+Considereremo come estendere la definizione formale di conoscenza individuale a conoscenza collettiva e considereremo come esempio di sistema per la gestione della memoria collettiva Wikipedia con il suo sistema di supporto Wikimedia.
+
+Dovremmo quindi estendere la definizione data da Dresch a definizione di conoscenza collettiva.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez16_p04_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La nostra considerazione è che dobbiamo passare dalla conoscenza individuale alla conoscenza collettiva.
+Questo comporta quindi una trasformazione delle entità considerate individuo a collettività con le relazioni, gli strumenti di gestione corrispondenti e considerare i contributi collettivi rispetto al contributo prodotto da una collettività.
+L'esempioche considereremo è quello della Wikipedia, quindi  andremo a verificare se le funzioni che sono offerte da questo sistema servano effettivamente a gestire questo passaggio; 
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.70\textwidth,
+                    trim=00 40 20 40, % L B R T
+                    clip]
+                    {images/Lez16_p04_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+abbiamo una conoscenza individuale che dobbiamo passare alla conoscenza collettiva.
+
+Abbiamo detto che la conoscenza è credenza vera e giustificata.
+Nel passaggio al collettivo consideriamo credenza collettiva la somma delle credenze portate da tutti i singoli membri della comunità, i contributi individuali sommati; sono tutti i contributi portati sul singolo elemento di conoscenza che si sta producendo.
+Sulla valutazione di verità della credenza possiamo intervenire considerando non più il valore di verità, perché considerando la verità di contributi dinamici di più persone rimane naturalmente impossibile, ma possiamo considerare l'accordo raggiunto sul contributo in itinere, sul contributo a cui si sta collettivamente contribuendo.
+
+Quindi non considereremo la verità nella conoscenza collettiva, ma la condivisione di una data credenza.
+
+Come ultimo passo dobbiamo sostenere la giustificabilità della credenza.
+
+Questo è una funzione sia della possibilità di verbalizzare la discussione avvenuta attorno ai vari contributi che si stanno producendo, sia di mantenere il versioning, quindi di mantenere i vari contributi che sono stati nel tempo portati con la motivazione del perché sono stati mantenuti.
+
+Andiamo quindi a collegarci con la Wikipedia.
+Colleghiamoci quindi alla pagina della conoscenza.
+
+Sono disponibili su ogni pagina della Wikipedia alcune funzionalità.
+Discussione: ci permette di verbalizzare tutte le discussioni che sono state fatte dagli utenti che hanno partecipato alla produzione di questa credenza, di questo elemento attualmente di conoscenza; la discussione permette di memorizzare tutti gli interventi.
+
+La modifica del sorgente, cioè come possiamo inserire i vari contributi; questa funzionalità ci permette di visualizzare il sorgente in un linguaggio semplice, una versione semplificata del noto HTML.
+
+Un'altra funzionalità che ci serve è la cronologia che memorizza tutti i contributi con l'ora, il giorno e gli estremi dell'utente che ha portato il contributo alla composizione di questo elemento di conoscenza.
+
+L'elemento voce è l'elemento di visualizzazione, come presento l'elemento che stiamo costituendo, la credenza che stiamo partecipando a comporre.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.70\textwidth,
+                    trim=00 20 20 20, % L B R T
+                    clip]
+                    {images/Lez16_p04_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Riassumendo, vediamo ora il processo di conoscenza collettiva come avviene con le funzionalità offerte dalla Wikipedia e come viene svolto rispetto alla definizione che abbiamo esteso per la conoscenza collettiva.
+
+La credenza collettiva è allora la somma dei contributi che i vari utenti portano su ogni singola pagina, che noi consideriamo la credenza in costruzione, la credenza in crescita che dovrà eventualmente raggiungere una stasi, quindi un accordo fra tutti i membri della comunità che indicheremo Si.
+
+La funzione di discussione, o meglio la memorizzazione di quanto discusso, rappresenta lo strumento per far crescere la giustificazione che dovrà accompagnare la credenza nel suo percorso verso il diventare conoscenza.
+
+Quindi la credenza è sottoposta verifica con la discussione, l'ambito della discussione fino a che non raggiungerà un accordo, una condivisione dichiarata, verbalizzata nella discussione o almeno osservata nella stasi di arrivo dei contributi, i contributi non arrivano.
+
+Se la credenza non è condivisa, quindi è obiettata, questo significa che apparirà un successivo utente, un ulteriore membro della comunità che inserisce un nuovo contributo, può essere un nuovo membro come stavamo dicendo o può essere un membro della comunità che ha partecipato alla discussione che non è concorde con quanto stabilizzato in quel momento in rete.
+
+Se la credenza è condivisa invece ed è verbalizzata la sua condivisione nella sezione discussione, allora l'ultimo utente rimarrà tale, non ci sarà per un certo periodo ulteriore contributo.
+
+Teniamo presente che in una comunità aperta, in una comunità collaborativa come quella che gestisce, che fa crescere, che anima la Wikipedia, l'accordo raggiunto su ogni contributo è temporaneo; in qualsiasi momento questo accordo può essere rotto o meglio dinamizzato, modificato da un nuovo arrivo, da un ripensamento, da un ulteriore studio, da un approfondimento o da un'ulteriore informazione che è venuta a portare innovazione, a portare una novità nella credenza stabilizzata come conoscenza collettiva.
+
+Le funzioni che offre su ogni pagina prodotta, quindi su ogni credenza collettiva prodotta, sono la modifica per creare o modificare un contributo, la cronologia per la memorizzazione di tutti i contributi intervenuti e quando sono stati effettuati e chi li ha effettuati, la discussione, quindi la verbalizzazione della giustificazione, e eventuale ulteriore modifica a rottura dei contributi degli accordi stabilizzati.
+
+Nel caso di credenza collettiva non condivisa, il processo dovrà ricominciare, ogni nuovo contributo dovrà essere nuovamente sottoposto alla verifica della comunità.
+
+Spunti di riflessione: Vorrei che costruiste un esempio di conoscenza prodotta collettivamente.
+Potete utilizzare un sistema che andate a individuare catalogato come sistema per la conoscenza collettiva, verificare le funzionalità, quindi ancora una volta seguire analiticamente la definizione che abbiamo presentato e verificare se quanto viene gestito, quanto viene prodotto segue sia la definizione di conoscenza collettiva formale che abbiamo presentato sia se il sistema fornisce le funzionalità per gestirla.
 
