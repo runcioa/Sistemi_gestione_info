@@ -1,7 +1,6 @@
-\chapter{Lezione 7 - Workflow - Flusso lavorativo}
+\chapter{Lezione 20 - Ontologia}
 
-Benvenuti a tutti a questa lezione sul flusso lavorativo, workflow.
-Gli argomenti che tratteremo in questa lezione sono due definizioni di flusso di lavoro, vedremo le caratteristiche di un sistema per la gestione automatica dei flussi di lavoro e analizzeremo l'architettura di un sistema per la gestione dei flussi di lavoro presentata dalla workflow management coalition.
+Gli argomenti che affronteremo in questa lezione sono una definizione dell'ontologia, la sua costituzione e gli strumenti per l'inferenza; strumenti che permettano di svolgere dei ragionamenti automaticamente sulla base della conoscenza formalizzata, racchiusa, archiviata in una ontologia.
 
 Argomenti trattati:
 
@@ -9,9 +8,9 @@ Argomenti trattati:
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.50\textwidth,
-                    trim=40 100 40 60, % L B R T
+                    trim=40 140 40 60, % L B R T
                     clip]
-                    {images/Lez08_p01_fig_02}
+                    {images/Lez20_p01_fig_02}
   % \caption{Sommario}
   % \label{fig:Lez15_p06_fig_02}
 \end{figure}
@@ -19,3 +18,580 @@ Argomenti trattati:
 \noindent
 
 
+\section{Ontologia}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 140 40 60, % L B R T
+                    clip]
+                    {images/Lez20_p01_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Ne diamo una definizione in qualche modo indiretta.
+Sviluppare un'ontologia equivale a fornire una esplicita specifica di concettualizzazione; 
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez20_p01_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+E' esplicita in quanto l'ontologia è codificata e deve essere interpretabile sia da uomini sia da macchine.
+Gli uomini richiedono un tipo di linguaggio, un tipo di rappresentazione, un modello che sia di riferimento per costruire l'ontologia, ma che sia anche utilizzato poi di ritorno per la rappresentazione della struttura che è stata costruita a seguito della formalizzazione e dai risultati.
+
+Per le macchine esistono degli strumenti che ci permettono di esprimere la formalizzazione in una forma che peraltro almeno come utenti della conoscenza non ci riguarda più.
+
+Specifica perché è una rappresentazione astratta del mondo, meglio è una specifica per la costruzione di una rappresentazione astratta del mondo che mostri la realtà così com'è.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 80 40 60, % L B R T
+                    clip]
+                    {images/Lez20_p01_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+In informatica le ontologie, queste rappresentazioni servono come strumento per lo sviluppo di intelligenza artificiale.
+
+Abbiamo da una parte un problema di formalizzazione, di modellazione e rappresentazione di una scena reale, di una parte reale del nostro mondo, della nostra conoscenza, e dall'altra parte la necessità di esprimere le regole, i ragionamenti che noi possiamo costruire su questa base, per costituire quella che chiamiamo intelligenza artificiale non indicata come settore disciplinare, ma proprio come processo intellettivo.
+
+È un processo concettuale e pragmatico, pragmatico perché viene da un'analisi disciplinare di un dominio specifico e perché vedremo è utile che abbia un utilizzo, uno scopo ben specifico in uno specifico settore.
+
+È una formalizzazione condivisa di una fetta di realtà, di un'area della realtà.
+
+Condivisa perché la condivisione della conoscenza rende più ampio il suo utilizzo, rende più sicuro il suo utilizzo, quindi il valore dell'ontologia che abbiamo costruito.
+
+Vedremo che la costruzione di un ontologia è un processo abbastanza complesso che richiede energie sia intellettive sia computazionali e quindi costoso secondo diversi aspetti.
+
+Il suo utilizzo è ampio come diversa possibilità, quindi riutilizzo e condiviso, quindi utilizzo effettuato da parte di molti utenti, rende l'efficacia di una ontologia più estesa.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 80 40 60, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La rappresentazione riguarda concetti che sono interrelati, quindi individuazione di concetti singoli e delle loro relazioni.
+Concetti e relazioni appartenenti o estratti, riferiti a un dominio specifico, il dominio di provenienza e il dominio target, dominio di utilizzo.
+
+La formalizzazione di realtà con il linguaggio della logica.
+
+I linguaggi logici vengono utilizzati per effettuare la rappresentazione formale o anche vengono utilizzati come ausilio da chi effettua il processo, l'attività di formalizzazione della realtà e vedremo che i linguaggi della logica devono anche essere implementati in linguaggi di programmazione per poter gestire le ontologie, per poter effettuare ragionamenti in maniera automatica con l'ausilio dei calcolatori.
+
+Servono strumenti per la conduzione dei ragionamenti automatici.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamo in questa slide una rappresentazione grafica di una semplice ma reale ontologia realizzata per un'applicazione medica in cui vediamo i nodi che rappresentano i nodi della rete concettuale e individuano i concetti, per esempio abbiamo a fronte di un esame il protocollo da seguire, il paziente a cui è riferito l'esame.
+Gli esami possono appartenere a una classe concettuale imaging, quindi riferiti a diagnostica per immagine oppure ad altro tipo.
+All'esame possono essere legati dati di altro genere.
+L'esame di diagnostica per immagine può appartenere a diversi tipi.
+
+Gli archi di questa rappresentazione rappresentano i legami che ci sono tra i vari concetti; in questa rappresentazione gerarchica abbiamo due tipi di relazione individuati con colori diversi.
+
+In una rappresentazione, in una tassonomia di base per la costruzione di una ontologia, in genere utilizziamo appunto una relazione di specializzazione, la relazione chiamata "e un", che indica proprio che il concetto puntato, quindi il concetto seguente appartiene alla stessa classe del concetto precedente essendone una sua specializzazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le regole per il ragionamento automatico. Vediamone alcuni esempi.
+Se il paziente X ha la proprietà indice di massa corporea associata a un valore Y e Y è compreso tra 25 e 29.9, allora X è sovrappeso.
+Abbiamo evidenziato in arancione gli elementi misurati che corrispondono ai valori numerici nella nostra ontologia archiviata.
+
+La prima parte di una regola è la proposizione di cui dobbiamo verificare la veridicità; se il paziente con vari valori che istanziano questa proposizione.
+
+La seconda parte, allora X, è sovrappeso, è la deduzione; quanto non è archiviato nella nostra ontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamone un altro esempio analogo di regola espressa in un linguaggio naturale ma che rappresenta piuttosto bene una regola implementabile e eseguibile automaticamente.
+
+Se il paziente X ha la proprietà individuata come indice di massa magra associata ad un valore Y e Y è minore di 18.9 e il paziente X ha la proprietà età associata ad un valore Z, Z è compreso tra 18 e 35 e X ha pure la proprietà sesso associata ad un valore V e V è uguale a M, allora X è sarcopenico.
+
+Allora X è sarcopenico, è la deduzione che noi possiamo trarre se la proposizione indicata in linguaggio naturale istanziata con i valori indicati in rosso è verificata.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le caratteristiche di una ontologia: è una rappresentazione semantica interpretabile da un sistema di calcolo. Il concetto di ontologia non proviene dall'ambito informatico e la definizione originaria è stata adattata al nostro ambito scientifico tecnologico.
+L'ontologia che noi consideriamo ha uno scopo di elaborazione automatica, di reggere applicazioni di intelligenza che possano essere riferite a ragionamenti condotti automaticamente, quindi la nostra richiesta è che il tipo di rappresentazione che viene fatta di un'ontologia sia formalizzata ed esprimibile in un linguaggio di programmazione, in un linguaggio leggibile, interpretabile, eseguibile da un sistema di calcolo.
+
+Un'ontologia perché sia efficace deve essere indipendente dall'applicazione specifica deve essere una base di conoscenza utilizzabile in più casi possibile, deve essere riusabile per come è stata prodotta e per come viene rappresentata, riusabile da applicazioni differenti e per scopi differenti. %13:31
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 80, % L B R T
+                    clip]
+                    {images/Lez20_p02_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'ontologia è un tramite tra applicazione e la realtà modellata; le applicazioni risultano come la simulazione di esperienze di fenomeni che agiscono sulla realtà effettiva che noi abbiamo rappresentato nello schema della ontologia.
+
+Inoltre, gli schemi della realtà devono essere rappresentati con linguaggi dichiarativi delle caratteristiche della realtà che noi stiamo modellando, come per esempio i linguaggi ontology web language o il riferimento resource description framework.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il web ontology language individua una famiglia di linguaggi di markup; i linguaggi di markup provengono dai linguaggi dei tipografi che usavano scrivere annotazioni o istruzioni sul bordo delle stampe.
+Questi linguaggi sono dichiarativi e indicano le modalità di formattazione, di rappresentazione dei documenti che costituiscono gli elementi che andiamo a costituire, in questo caso lo schema di un'ontologia; serve questo linguaggio per la costruzione di basi di conoscenza e di ontologie.
+
+Questo linguaggio estende il modello dei dati resource description framework ed è un linguaggio sostenuto dal W3C, è diventato uno standard per la rappresentazione eseguibile di conoscenza o di ontologie in ambito web.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il resource description framework è una famiglia di specifiche per metadati utilizzati per descrizioni concettuali, per la formalizzazione automatica, eseguibile, trattabile automaticamente di concetti, descrizioni semantiche e naturalmente informazioni a corredo.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+E' un framework che è stato realizzato specificatamente per il web, offre diverse sintassi e formati per la specifica dei metadata orientato proprio allo sviluppo di applicazioni di gestione della conoscenza o alla gestione naturale di ontologie.
+
+Anche questo è un framework, un oggetto sostenuto dal W3C, uno standard in ambito web, in ambito internet.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 140 20 80, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un'indicazione molto rilevante è che la modellazione che viene rappresentata, l'ontologia o la base di conoscenza, la concettualizzazione che viene formalizzata, sia condivisibile in uno specifico dominio.
+
+La condivisione rende la rappresentazione accettata da una comunità di utenti, da una comunità target e utilizzata più diffusamente, quindi accresce l'utilità dell'ontologia prodotta.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le caratteristiche principali sono tre, l'obiettivo di un'ontologia, il livello di formalizzazione che è stato adottato e il livello di astrazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p03_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'obiettivo è la condivisione della conoscenza, se nella definizione primaria avevamo indicato la formalizzazione di una conoscenza, qui specifichiamo che questa formalizzazione deve essere condivisa. L'obiettivo di un'ontologia è che questa formalizzazione sia condivisa.
+
+Può rappresentare anche una formalizzazione di un flusso di lavoro, da una parte il primo obiettivo indica la condivisione della conoscenza, in quest'altro obiettivo indichiamo la condivisione di un processo, la condivisione della conoscenza tacita, di una conoscenza contenuta nella prassi, in una procedura di lavoro.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p04_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il livello di formalizzazione può essere differenziato.
+
+Una ontologia può essere informale, per cui espressa in linguaggio naturale, ma in questo caso intuiamo che l'utilizzo della stessa in ambito informatico per applicazione sarà limitato; può essere considerata una ontologia in una fase non ancora matura per il suo utilizzo in ambito automatico.
+
+Abbiamo l'ontologia a livello di formalizzazione alto, quindi già espressa in concetti e rappresentata mediante un linguaggio eseguibile e una formalizzazione intermedia che è in parte formalizzata in linguaggio formale, quindi eventualmente i concetti, la tassonomia di base può essere già formalizzata come eseguibile, formalizzata mediante il web ontology language, per esempio, ma la parte di ragionamento non è ancora espressa in uno dei linguaggi logici che possano essere eseguibili con un calcolatore.
+
+Inoltre il livello di formalizzazione dipende dall'obiettivo e dalla comunità d'uso.
+
+Faccio presente che il punto di arrivo finale deve essere un alto livello di formalizzazione, cioè l'obiettivo finale di un ontologia è comunque quello dell'utilizzo in applicazioni automatiche.
+
+Quella che individuiamo come comunità d'uso può essere una comunità a diverse fasi di sviluppo di un'ontologia, che è un oggetto informatico, un oggetto tecnologico piuttosto complesso e impegnativo che richiede un gran tempo e grande energia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p04_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La terza caratteristica principale è il livello di astrazione.
+
+Ci sono ontologie a diversi livelli di astrazione, a livello alto vengono individuati o vengono costituite ontologie composte di concetti generali e presumibilmente trasdominio, quindi che interessino diversi domini nell'ambito dei quali verranno poi sviluppate delle specializzazioni a completamento dell'ontologia generale o dell'ontologia ad alto livello di astrazione da cui siamo partiti.
+
+Queste ontologie legate al dominio sono chiamate ontologie specifiche, legate al dominio quali per esempio l'ambito medico o ingegneristico.
+
+Voglio ribadire che il processo di sviluppo dell'ontologia è un processo molto complesso e la possibilità di completare lo sviluppo è legata anche alla specificità che viene data a un'ontologia, quindi un'ontologia specifica è legata a un dominio specifico o meglio a un sottodominio specifico, per esempio un'ontologia legata all'ingegneria civile piuttosto che all'ingegneria informatica o a un settore medico, l'ambito della diagnostica per immagini piuttosto che l'ambito di un certo settore di esami da laboratorio oppure legati alla dieta, all'alimentazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p04_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Protégé è uno dei sistemi formali, dei sistemi eseguibili utilizzato per la costruzione di un'ontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p04_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Questo applicativo è un editor di ontologie; possiamo costruire la tassonomia, rappresentare i concetti e le loro relazioni di base per l'ontologia a cui ci stiamo riferendo.
+È un software free e open source, free nel senso che è gratuito open source, che possiamo intervenire per modifiche.
+
+È stato sviluppato dalle università di Stanford e dalla Università di Manchester e viene rilasciato sotto la licenza 1.1 pubblica Mozilla.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p04_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Questa iniziativa, questo progetto open source viene sostenuto da utenti privati, utenti universitari e governativi.
+
+Protégé è interoperabile con la versione 2 di web ontology language e resource description framework che è il framework di metadata per base di conoscenza e ontologie.
+
+Inoltre questo editor di ontologie a un'architettura plugin, indica che eventuali estensioni che vengano sviluppate dalla comunità di utenti sviluppatori di questo editor possono essere sviluppati in maniera da poter essere facilmente installati come estensione della configurazione principale in circolazione dell'applicativo.
+
+Spunto di riflessione: Trovate in internet un esempio di ontologia e provate a pensare se è specifica o di alto livello? Qual è l'obiettivo per cui è stata costituita e qual è il target per cui può essere utilizzata questa ontologia?
+
+\section{Strumenti per l'inferenza}%28:26
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 60, % L B R T
+                    clip]
+                    {images/Lez20_p05_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Gli strumenti per lo sviluppo di un ragionamento in ambito ontologico o meglio, di ragionamento automatico basato o sostenuto da una ontologia formale.
+
+È basato sulla definizione di schema di un'ontologia, quindi specifica regole semantiche per l'inferenza di nuova conoscenza.
+
+Consideriamo che la possibilità di trarre deduzioni dai dati o dai concetti che abbiamo archiviato e rappresentato in maniera interrelata sia la produzione di conoscenza nuova che potremo utilizzare per estendere l'ontologia nella sua configurazione archiviata.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p05_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Per la costruzione, per la descrizione di ragionamenti automatici abbiamo uno strumento, il semantic web rule language che è un linguaggio nato dall'integrazione di due linguaggi, il web ontology language e il rule markup language, un altro dei linguaggi di markup utilizzato in ambito web.
+
+È stato proposto nel 2004 dalla Stanford University, dal National Results Council of Canada e dal Joint United States European Ad hoc Agent Markup Language Committee, che è un gruppo costituito dagli Stati Uniti e da un programma europeo di sviluppo di politiche di ricerca.
+
+Questo linguaggio è sostenuto dal W3C, quindi è considerato uno standard o un riferimento per lo sviluppo di ontologie e di applicazioni legate alle ontologie in ambito web.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p05_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+È un linguaggio che ha una alta espressività basata sulla formulazione di regole formali generative.
+
+Una regola formale generativa è una regola che è formata da un antecedente e un conseguente.
+Se l'antecedente è vero, se è verificato, è vero anche il conseguente e possiamo applicare il conseguente.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p05_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il National Research Council of Canada è un ente primario di organizzazione della ricerca e della tecnologia. Dipende dal governo del Canada, dal Ministero dell'Industria.
+Il suo obiettivo è il coordinamento di ricerca e sviluppo in ambito scientifico e tecnologico.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p05_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un altro importante gruppo, partner nella proposta del linguaggio che abbiamo presentato, è il Joint US\&EU Ad hoc Agent Markup Language Committee.
+È costituito da DARPA che è un'agenzia coordinata dal Ministero della Difesa statunisense, responsabile dello sviluppo di nuove tecnologie.
+Il secondo partner europeo è l'European Union Information Society Technology Program, IST, costituito per la definizione e l'implementazione di politica di ricerca e sviluppo nell'ambito delle tecnologie per l'informazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il Rule Markup Language che è uno degli elementi costituenti il linguaggio, è stato presentato dall'industria e dall'università e permette l'espressione di regole in XML, Extensible Markup Language; la formulazione di deduzioni e di regole di riscrittura, la formulazione, lo sviluppo di ragionamenti per la composizione o l'analisi di teorie o di dimostrazioni di tesi, di teoremi.
+
+È un tipo di linguaggio utilizzato proprio in questo ambito.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamo il tipo di regole che sono formulabili con questo linguaggio.
+Sono regole formali generative formate da un antecedente e un conseguente.
+Sono costituite da quelli che chiamiamo atomi che possono essere proposizioni indicate come classe, proposizioni di confronto o basate, come nell'ultimo caso, su regole, su proposizioni più semplici già implementate nel linguaggio stesso.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Con C viene indicato nell'atomo classe, P è una proprietà da verificare sulle due variabili, mentre quella che abbiamo indicato con R è una relazione predefinita, chiamata built-in, cioè una relazione che è fornita e implementata nel linguaggio; la dobbiamo solo utilizzare.
+
+X e y sono variabili, istanze dei concetti o valori.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le relazioni predefinite sono proprietà complesse e non devono essere specificate, per esempio possono essere operazioni matematiche, sono già implementate nel linguaggio.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Una classe è considerata vera se x è una sua istanza.
+
+La proposizione se x e y sono istanze di una classe, sono legate dalla proprietà indicata, cioè se verificano questa proprietà.
+
+Identico a se x e y sono uno stesso oggetto appartenente a quella classe, sono la stessa istanza.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 40, % L B R T
+                    clip]
+                    {images/Lez20_p06_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Differente da, è vera se x e y individuano istanze diverse, oggetti diversi di una classe.
+
+Predefinita è la proposizione che è vera se la relazione R è verificata sui parametri, sugli attributi x e y che sono stati specificati.
+
+Spunti di riflessione: Riferitevi all'ontologia che avete specificato nello spunto precedente di questa lezione e accrescetela con regole formali generative costituite con gli atomi che abbiamo ora mostrato.
