@@ -1,7 +1,6 @@
-\chapter{Lezione 7 - Workflow - Flusso lavorativo}
+\chapter{Lezione 21 - Sviluppo di un'ontologia}
 
-Benvenuti a tutti a questa lezione sul flusso lavorativo, workflow.
-Gli argomenti che tratteremo in questa lezione sono due definizioni di flusso di lavoro, vedremo le caratteristiche di un sistema per la gestione automatica dei flussi di lavoro e analizzeremo l'architettura di un sistema per la gestione dei flussi di lavoro presentata dalla workflow management coalition.
+Gli argomenti che affronteremo in questa lezione sono i tipi di ontologie e la descrizione del processo di sviluppo di un'ontologia.
 
 Argomenti trattati:
 
@@ -11,7 +10,195 @@ Argomenti trattati:
   \includegraphics[width=0.50\textwidth,
                     trim=40 100 40 60, % L B R T
                     clip]
-                    {images/Lez08_p01_fig_02}
+                    {images/Lez21_p01_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+\section{I tipi di ontologia}
+
+
+Le ontologie sono classificate in diversi tipi a seconda dei loro scopi e della realtà che vanno a rappresentare e formalizzare.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p01_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il primo tipo riguarda le ontologie per la rappresentazione di conoscenza.
+In questo caso le ontologie sono rappresentazioni concettuali di paradigmi, lo scopo principale di questo tipo di ontologie è la rappresentazione di strutture, ambienti di rappresentazione, schemi mentali, schemi concettuali che potranno essere utilizzati per la composizione o di riferimento per la strutturazione di ragionamenti.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p01_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un altro esempio riguarda le meta-ontologie che descrivono oggetti di alto livello; il nome stesso ci fa capire che questo tipo di ontologie formalizza concetti di alto livello; concetti generali che devono essere specializzati in domini specifici.
+
+Quindi sono ontologie trans-dominio. Una caratteristica di queste ontologie è proprio che sono costruite come ombrello, come struttura mentale, come rappresentazione della conoscenza ma a un livello molto generale, a un livello di astrazione molto alto che viene costruito con esperti di diverse discipline o diversi domini.
+
+Poi le ontologie sono specializzabili, la loro natura è di essere in un secondo tempo specializzate.
+C'è da fare una considerazione.
+
+Le ontologie sono degli oggetti tecnologici costruibili con un grande dispendio di risorse intellettive umane e per la loro gestione serve una certa potenza di calcolo.
+
+Le metaontologie o le ontologie generali, le ontologie transdominio esistono a livello di classificazione ma sono molto più frequenti ontologie costituite già specifiche per un dato dominio, perché il riferimento reale è più preciso, più noto, più limitato e quindi più facilmente manipolabile e trattabile per una formalizzazione che deve essere portata poi all'esecuzione su un calcolatore, al trattamento automatico.
+
+Le meta-ontologie naturalmente devono essere riusabili.
+
+
+Specializzarla indica che viene accresciuta la tassonomia di riferimento, lo schema di una ontologia con sottoschemie o sottoalberi tassonomici specifici per un dato dominio.
+
+La struttura, la terminologia, il linguaggio legato all'ontologia devono essere utilizzabili in tutti i domini a cui si rivolge, a cui è orientata lo sviluppo della metaontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p01_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Altro tipo di ontologie sono le ontologie di dominio, le ontologie specifiche, legate ad uno specifico dominio applicativo.
+
+Questa classe di ontologie è la più diffusa perché il dominio ha un linguaggio più specifico, più limitato, più controllato, ha una conoscenza più limitata anche se per quanto specifico possa essere un settore scientifico tecnologico di riferimento, ci rendiamo ben conto che la conoscenza è comunque molto ampia.
+
+Anche un dipartimento di un'organizzazione, dipartimento progettazione, dipartimento meccanica o il dipartimento marketing di un'organizzazione hanno una conoscenza piuttosto sviluppata e piuttosto dinamica, quindi utilizzabile.
+
+Questo tipo di ontologie è specifico per un dato dominio, ma deve essere riusabile nell'ambito dello specifico dominio, questo vuol dire che nell'ambito dello specifico dominio le applicazioni utilizzate, le organizzazioni dovranno poter usufruire di questa conoscenza formalizzata.
+
+Sono basate su tassonomie di concetti e attività specifiche del dominio; questo indica proprio che queste ontologie possano essere utilizzate come formalizzazione di una conoscenza di riferimento, ma questa conoscenza può anche essere conoscenza tacita, quindi la conoscenza non esplicitata, implicita nell'esperienza dei lavoratori dell'organizzazione o nell'attività svolta.
+
+Vi sono ontologie che sono un'opera di conoscenza tacita un'opera dell'organizzazione o nell'attività svolta.
+
+Ci sono allora ontologie di dominio che possono essere utilizzate sia per la rappresentazione, per il controllo, per l'analisi dei processi di lavoro o estratte come rappresentazione di conoscenza inclusa in queste pratiche lavorative.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p02_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Altra classe di ontologie sono le ontologie di attività di dominio focalizzate su specifici problemi o attività.
+È stata definita una specifica classe di ontologie per processi o per la risoluzione di problemi, per la strutturazione di soluzioni a un problema o per la definizione o sviluppo di processi lavorativi o di attività che devono essere attività piuttosto complesse, che devono essere nel tempo formalizzate per poter dare un riferimento ai vari partecipanti o sottoposte a un processo di analisi, controllo e valutazione automatico.
+
+Il vocabolario dei termini è legato alla modellazione di questa attività.
+Il vocabolario dei termini di un'ontologia di attività è il vocabolario di un'ontologia di attività è il linguaggio acquisito dal processo di lavoro.
+
+Queste ontologie sono orientate al problem solving, sono specifiche per la soluzione di problemi o per la prevenzione, quindi per il controllo dei processi lavorativi allo scopo di prevenire eventuali rischi o controllarne il buon funzionamento o risolvere appunto problemi che eventualmente insorgono.
+
+Queste ontologie sono specifiche o multidomini.
+
+Il dominio di conoscenza può essere originario per un'ontologia di attività, ma se si rivolge a un processo lavorativo o a una specifica soluzione di un problema, la soluzione o il processo lavorativo potranno essere utilizzati, potranno essere caratteristici anche di altre realtà e quindi la possibilità di riusare queste attività che nascono molto specifiche anche in settori differenti.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p02_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le ontologie applicative sono legate a uno specifico dominio in cui l'obiettivo specifico è legato a una applicazione.
+L'evento che ha causato la necessità o che ha richiamato la necessità di implementare un'ontologia è la realizzazione di un'applicazione specifica.
+Abbiamo la necessità di un applicativo che sarà una simulazione di un'esperienza reale e la realtà su cui questa applicazione viene svolta sarà costituita da questa ontologia applicativa.
+Quindi abbiamo la necessità di sviluppare un applicativo ma questo applicativo ha bisogno di operare su una base di conoscenza; non bastano dati organizzati in maniera semplice o secondo modelli predefiniti anche se consolidati in maniera standard, ma verrà dedotto lo schema dell'ontologia dalle necessità di questa applicazione. 
+Questa ontologia quindi collega la specifica applicazione alla realtà.
+Risulta una diciamo simulazione di un'esperienza sulla realtà rappresentata.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 60 40 60, % L B R T
+                    clip]
+                    {images/Lez21_p02_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un altro tipo di ontologia è l'ontologia generica costituita da una tassonomia di cose, eventi e concetti.
+Sono ontologie da non confondere con le meta-ontologie o le ontologie di alto livello di astrazione; queste ontologie non hanno un settore disciplinario, non hanno un dominio o più domini di riferimento, sono ontologie che vengono realizzate senza necessità o senza riferimento ad una futura specializzazione.
+
+L'obiettivo è la aspecificità, la riusabilità più estesa, più generale. 
+
+Ribadisco che più è generale l'ontologia, più è complessa o impegnativa o costosa la sua realizzabilità e la sua effettiva riusabilità sarà difficilmente molto estesa.
+
+Spunto di riflessione: Provate a recuperare in internet un esempio di ontologia. A che tipo appartiene?
+Recuperate una qualsiasi ontologia e vedete delle classiche che abbiamo individuato, metaontologie, ontologie specifiche, ontologie di attività, in quale classe riuscite ad associare questa ontologia che avete recuperato.
+
+\section{Processo di sviluppo di una ontologia} %15:00
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p02_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+E' un'attività complessa, dispendiosa e multidisciplinare perchè anche se l'ontologia riguarda un dominio specifico, per la sua costruzione saranno necessari più esponenti di un'autonomia e più esperti, più figure professionali con esperienza specifica in campi disciplinari differenti.
+Per esempio serviranno esperti del dominio di riferimento dell'ontologia, esperti informatici che possano effettuare operativamente il processo di formalizzazione e di espressione dell'ontologia in uno dei linguaggi eseguibili sul calcolatore; avremo anche bisogno di persone che definiscano gli strumenti applicativi per l'uso e il riuso nei vari settori disciplinari delle ontologie.
+
+Il costo dello sviluppo di un'ontologia è in termini di tempo e di risorse economiche.
+Il tempo perché è un processo complesso che richiede una notevole collaborazione, il processi di formalizzazione si scontra con le difficoltà dovute alle differenze dei linguaggi delle figure professionali di esperienze differenti e la ricerca del livello di dettaglio, del livello di formalizzazione, del livello di astrazione a cui bisogna portare la ontologia.
+Il costo economico è dovuto proprio al tempo in cui vengono impiegate le persone, quindi al tempo uomo.
+
+Se è una ontologia di dominio serve la ricerca di un'intesa, di collaborazioni di specialisti multidisciplinari, ma anche dello stesso dominio.
+
+Le ontologie fatte dalla conoscenza sviluppata sulla base di una conoscenza individuale, non multidisciplinare, ma da una unica persona, sono ontologie piuttosto semplici, piuttosto elementari che non hanno una prospettiva di uso molto diffuso.
+
+\subsection{Multidisciplinarietà}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_01}
   % \caption{Sommario}
   % \label{fig:Lez15_p06_fig_02}
 \end{figure}
@@ -19,3 +206,346 @@ Argomenti trattati:
 \noindent
 
 
+Lo specialista del dominio seleziona i concetti chiave.
+
+Lo specialista informatico e lo specialista del dominio organizzano la struttura gerarchica di concetti.
+
+Questa tassonomia, questa è una struttura gerarchica, un albero che rappresenta elementi, nodi, in cui cambiando il livello si specializzano i nodi.
+Quindi un nodo di un livello è collegato al nodo del livello inferiore se è una sua specializzazione.
+Quindi i concetti rappresentati nei nodi sono classi che includono le varie istanze, i vari oggetti, i vari elementi che sono rappresentati.
+
+Ecco che la necessità delle due figure professionali è proprio perché una persona è portatrice di questa conoscenza in maniera esplicita perché sa leggere, sa consultare, sa quali sono i testi di riferimento da utilizzare per la costituzione dell'ontologia, ma è portatore anche della conoscenza da eventualmente esplicitare per costruire questa ontologia.
+
+L'informatico sa che tipo di oggetto bisogna costruire, sa cosa vuol dire una rappresentazione, uno strumento che dovrà essere elaborato automaticamente e conosce gli strumenti, i linguaggi per trattarlo.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La gerarchia classificatoria di una ontologia è una tassonomia.
+
+Stiamo analizzando il processo di sviluppo effettivo di una ontologia.
+
+Lo schema di rappresentazione di una ontologia non è una gerarchia classificatoria, non è una tassonomia, è molto più complesso, ma il processo di sviluppo consolidato per lo sviluppo delle ontologie prevede che il primo schema sia semplice.
+
+La prima rappresentazione dell'ontologia deve rappresentare le relazioni di specializzazione tra i vari concetti e questo produce anche un problema da affrontare sulla selezione dei primi concetti da utilizzare per costituire questo schema.
+
+Poi vedremo che verranno introdotte delle relazioni tra i concetti più complessi, eventualmente la ontologia verrà estesa con concetti che non sono in immediata relazione di specializzazione con altri concetti della tassonomia e che hanno delle relazioni o delle proprietà che li legano a questi concetti piuttosto complessi.
+
+Il primo compito in autonomia dell'informatico sarà la formalizzazione della gerarchia e a seguito la rappresentazione della gerarchia con applicativi opportuni, di cui uno è protegere (editor open source freeware) che permette in maniera abbastanza semplice di costruire una formalizzazione, di esprimere in un linguaggio di programmazione la formalizzazione della ontologia e produrne alcune rappresentazioni.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 20, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Questo esempio è una schematizzazione di tassonomia in dominio medico, è un esempio che è stato stilizzato per renderlo più leggibile nella slide, ma che è stato prodotto con protegere.
+
+I nodi rappresentano concetti legati al dominio, sono i concetti indicati dal medico e sono tutti concetti, a questo livello di complessità dello schema dell'ontologia, che sono in un legame di specializzazione.
+Per esempio persona è una classe più generale delle persone in una condizione normale piuttosto piuttosto che sovrappeso piuttosto che obese piuttosto che invece sottopeso. Intuiamo così che questa tassonomia è proprio costituita per rappresentare la conoscenza in ambito medico ma specificatamente in ambito legato alla alimentazione.
+
+Anche l'altro concetto di secondo livello, esame, viene specializzato in vari tipi di esame, vari tipi di riscontro che si possono avere dai vari esami, quindi in questo caso è diagnostica per immagini, esami pittoriali, esami che mandino dati più semplici come risultato o che producano dei segnali.
+
+La root, la radice, l'origine di un'ontologia a volte è fittizia, in questo caso è chiaro, abbiamo posto come origine, thing, cosa, per unificare, per dare un unico punto di partenza a questa gerarchia.
+
+\subsection{Il metodo di sviluppo di una ontologia}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il metodo di sviluppo di una ontologia è l'attività per la creazione o è la sequenza di attività per la creazione di un'ontologia.
+
+È l'insieme delle attività che costituiscono la gestione del ciclo di vita di un'ontologia, che bisognerà individuare.
+
+Include anche i metodi che vengono adottati operativamente per la creazione dell'ontologia, non stiamo quindi parlando del metodo di sviluppo che stiamo vedendo in questo momento, ma proprio metodi specifici di interfacciamento, di collaborazione, di lavoro tra il caso precedente, il medico e l'informatico, l'esperto disciplinare e metodi per la gestione, il controllo delle varie attività, metodi per la composizione della tassonomia, metodi bottom up piuttosto che top down o piuttosto che altri che vedremo nel proseguio.
+
+Il metodo di sviluppo include anche metodi per la creazione e strumenti dei linguaggi a supporto della rappresentazione dell'ontologia che è stata costruita.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'obiettivo di un metodo di sviluppo è creare un'ontologia; sembra una ovvietà, ma il metodo di sviluppo può anche servire per estendere e modificare un'ontologia esistente per esempio se partiamo da una meta-ontologia o da una ontologia di alto livello e dobbiamo specializzarla.
+In questo caso non la creiamo ma partiamo già da una situazione in cui abbiamo il punto di partenza ma anche delle convenzioni o delle scelte precedenti che dovremmo rispettare.
+
+Un altro obiettivo che può avere un processo di sviluppo è quello di collegare ontologie esistenti.
+
+Il dominio è un dominio disciplinare e per quanto semplice possa essere è complesso.
+
+Possiamo affrontare analiticamente il processo di sviluppo dell'ontologia del settore, specializzando o costruendo ontologie specifiche per sottodomini che poi vengono collegate.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 80 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p03_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le attività che costituiscono il metodo di sviluppo.
+Innanzitutto viene specificato nel dettaglio il ciclo di vita dell'ontologia; quali saranno le attività specifiche, le attività operative che devono essere svolte per la sua analisi, quali saranno i tipi di rapporti che verranno utilizzati, che tipo di tecniche di collaborazione per la formalizzazione, per la gestione dell'intero uso, per la formalizzazione, per l'inserimento nella realtà d'uso dell'ontologia.
+
+Vengono poi scelte le strategie più opportune per l'applicazione dell'ontologia.
+
+La costruzione di un'ontologia di avvio si riferisce al fatto che una buona tecnica operativa per lo sviluppo di un'ontologia è partire da una ontologia semplice, un germoglio di ontologia che poi verrà esteso; unire l'obiettivo della creazione di un'ontologia a quella della sua estensione applicando più volte l'intera sequenza di attività che vengono previste per lo sviluppo di un'ontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'adozione di una strategia di astrazione dei concetti.
+L'esperto disciplinare non è necessariamente una persona vezza ai processi di formalizzazione e vi sono poi diverse tecniche per selezionare i concetti più rilevanti per l'obiettivo che ci si pone.
+
+Specifica delle attività per la gestione del ciclo di vita. Per la gestione intendiamo il tipo di management che vuole essere fatto per le varie attività, il controllo dell'intero processo che è un processo lungo e complesso ed eventualmente la valutazione, l'analisi e i possibili rischi che possono incorrere in questo come in qualsiasi processo di sviluppo complesso.
+
+Viene data una specifica delle attività per l'installazione, per l'attivazione dell'ontologia che sarà realizzata e in seguito immediatamente dopo la manutenzione, l'accettazione e la condivisione.
+
+Le attività che devono essere effettuate sono la presentazione dell'ontologia, la motivazione dell'ontologia, la ricerca di una condivisione nell'ambito del settore disciplinario.
+
+Ricordiamo che l'ontologia è stata sviluppata con esperti di settore, con esperti disciplinari del dominio, ovviamente in un numero limitato, in un gruppo di lavoro limitato che dovrà estendere al resto dei partecipanti al domino, delle persone che lavorano nel dominio specifico le convenzioni, le scelte che sono state fatte ed eventualmente accogliere modifiche, richieste di modifica per l'ontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Lo schema di un'ontologia è composto da classi che sono i concetti del dominio, classe perché un concetto è una descrizione astratta di vari oggetti, di varie istanze.
+
+L'istanza è l'insieme degli oggetti descritti da un singolo concetto; Esame, nell'esempio precedente abbiamo visto tomografia piuttosto che radiografia, piuttosto che ecografia, è la descrizione di un insieme di istanze di questo tipo di esame.
+
+Inoltre abbiamo le proprietà; le proprietà sono relazioni tra le classi.
+
+Nella tassonomia che è uno degli elementi che costituiscono lo schema di un'ontologia, abbiamo incluso e rappresentiamo visivamente solo le relazioni di specializzazione.
+
+Le relazioni più complesse che intercorrono tra i concetti vengono rappresentati mediante proprietà.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Quando si parla di entità rispetto a uno schema di ontologia ci si riferisce a una classe, quindi un concetto, una proprietà o un'istanza, un oggetto singolo.
+
+Espressione è la formulazione di nozioni complesse del domino; un'espressione può essere anche la formulazione di una proprietà complessa che lega diversi concetti; può essere la formulazione di una proprietà complessa, può essere la formulazione di una regola, di un pattern da ricercare o da verificare in una configurazione di un'ontologia.
+
+A volte vengono definiti gli assiomi che sono delle asserzioni valide sul dominio ontologico, sul dominio di riferimento dell'ontologia.
+
+Sono regole e proposizioni che devono essere verificate, dogmi o punti di riferimento che devono essere utilizzate nello sviluppo dell'ontologia.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La tassonomia è la struttura dei concetti che vengono identificati e delle relazioni semplici, solo di partenza.
+Le relazioni complesse vengono definite dalle proprietà.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le proprietà esprimono fatti specifici o generici su istanze.
+
+Possiamo avere proprietà di relazione esplicite che legano istanze di più classi, quindi legano più concetti, oppure datatype che legano un'istanza a un valore, quindi assegnano degli attributi, valutano degli attributi a un concetto.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p04_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Le proprietà sono caratterizzate in cinque tipi: transitiva, simmetrica, funzionale, funzionale inversa e inversa.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Transitiva è una proprietà che se vale su due istanze (x,y) e (y,z) allora lega anche i due elementi (x, z).
+Sono proprietà che possono essere utilizzate, ad esempio, in rapporti parentali, rapporti di contiguità tipo convivenza o contatti avuti.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Simmetrica è la proprietà che, se valida su (x, y), deve necessariamente essere valida anche su (y, x); fa riferimento a proprietà che devono essere valide nei due sensi, non proprietà gerarchiche o proprietà tipo cucinare, vale per mangiare assieme a qualcuno, per analisi tipo la dieta seguita, piuttosto se trovato qualche elemento di disturbo nell'alimentazione.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Se x e y sono legati dalla proprietà e lo sono anche x e z, allora ci deve essere identità tra y e z.
+
+Questo tipo di proprietà può essere rilasciata e indebolita ponendo non un'uguaglianza tra y e z, ma una relazione.
+Se x e y sono legati da una proprietà che lega anche x e z, allora vi sarà necessariamente anche una relazione tra x e z.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Funzionale inversa, si inverte l'ordine degli operatori.
+Un caso di relazione, un caso di situazione in cui può essere considerata questa proprietà è il caso in cui x, y e z siano considerati utenti di servizi.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La funzione inversa è una proprietà Q che è valida se e solo se è valida la proprietà P applicata agli operatori in ordine inverso.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez21_p05_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Abbiamo tre modi per la quantificazione di una proprietà.
+
+Universale significa che una proprietà indica in una classe un sottoinsieme, una sotto classe di istanze. 
+Vale l'universalità se tutti gli elementi selezionati godono dell'appartenenza a questa classe.
+
+Esistenziale se la proprietà individua un insieme, una sotto classe e almeno uno di questi elementi gode della proprietà.
+
+La cardinalità permette di indicare minimo o massimo numero di elementi che possono o devono soddisfare la proprietà.
+
+Spunto di riflessione: riferitevi all'ontologia che avete indicato nello spunto precedente. Definite una proprietà transitiva e una simmetrica.
