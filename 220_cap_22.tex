@@ -1,7 +1,6 @@
-\chapter{Lezione 7 - Workflow - Flusso lavorativo}
+\chapter{Lezione 22 - Basi di dati spaziali}
 
-Benvenuti a tutti a questa lezione sul flusso lavorativo, workflow.
-Gli argomenti che tratteremo in questa lezione sono due definizioni di flusso di lavoro, vedremo le caratteristiche di un sistema per la gestione automatica dei flussi di lavoro e analizzeremo l'architettura di un sistema per la gestione dei flussi di lavoro presentata dalla workflow management coalition.
+Gli argomenti che tratteremo in questa lezione sono la gestione di basi di dati spaziali, i tipi di dati spaziali che possiamo gestire e le sorgenti di dati spaziali, quindi quali sono le diverse provenienze dei dati che noi tratteremo.
 
 Argomenti trattati:
 
@@ -11,7 +10,22 @@ Argomenti trattati:
   \includegraphics[width=0.50\textwidth,
                     trim=40 100 40 60, % L B R T
                     clip]
-                    {images/Lez08_p01_fig_02}
+                    {images/Lez22_p01_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+\section{Gestione delle basi di dati spaziali - strumenti per la gestione}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez22_p01_fig_04}
   % \caption{Sommario}
   % \label{fig:Lez15_p06_fig_02}
 \end{figure}
@@ -19,3 +33,530 @@ Argomenti trattati:
 \noindent
 
 
+
+Le basi di dati spaziali sono ottimizzate per dati georeferenziali, questo da una parte offre uno strumento più potente delle basi di dati tradizionali, dall'altra rende più complessa la gestione di questi dati perché la loro modellazione è più complessa.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez22_p01_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La georeferenziazione è l'attività con cui viene assegnata una posizione geografica a un'informazione. La posizione viene espressa in un sistema di coordinate.
+La georeferenziazione viene utilizzata dai sistemi per la gestione delle basi di dati spaziali, i database management system spaziali.
+
+Ogni elemento informativo gestito da un tale sistema è georeferenziato, quindi è associato a una sua posizione nello spazio.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez22_p01_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un sistema per la gestione delle basi di dati spaziali offre supporto ai dati spaziali attraverso un adeguato modello di dati che includerà le caratteristiche geometriche o topologiche dei dati.
+
+Un sistema di indici per la gestione fisica dei dati, strumenti per la gestione, per l'ottimizzazione delle interrogazioni.
+
+La gestione delle interrogazioni in questo tipo di sistemi, se sintatticamente è analoga alle interrogazioni nei database tradizionali, dall'altra parte la loro implementazione è molto più complessa, dovendo avere a che fare con operazioni confronti molto più complessi.
+
+Infatti vengono richiesti confronti geometrici, non solo confronti di uguaglianza maggiore o minore o confronto logico.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p02_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamo alcune differenze tra i database management system e i database management system spaziali.
+
+I primi manipolano dati semplici, numeri, stringhe, dati che rappresentano dati di tipo valuta, dati di tipo data, dati temporali che vengono trattati con operazioni piuttosto semplici.
+
+L'organizzazione dei dati viene descritta nello schema del database che comprende i nomi delle tabelle, gli schemi delle tabelle, i nomi e i tipi dei dati degli attributi e le relazioni tra le varie tabelle e le definizioni delle chiavi di collegamento.
+
+Questo tipo di sistema di gestione dei dati è efficiente anche su grandi quantità di dati.
+
+I database management system relazionali hanno avuto un grande successo per la loro elasticità, per la loro potenza espressiva, per la loro efficienza, per la loro capacità di trattare rapidamente grandi quantità di dati.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p02_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+I database management system non sono capaci di manipolare dati spaziali.
+
+I database management system richiedono una grande quantità di funzionalità supplementari, quindi uno strato di software supplementare per poter gestire dati spaziali; non nascono e non sono ottimizzati per la gestione di dati spaziali o dati georeferenziati.
+
+Per esempio, in un'interrogazione tipo: trova tutti gli studenti che abitano a 100 chilometri dalla sede centrale; questo è un tipo di interrogazione che viene effettuata su un database relazionale perché tutti i valori che vengono indicati possono essere registrati come valori di attributi in una tabella, come parametri che descrivono un'entità, quindi essere selezionati senza operazioni di calcolo complesse.
+
+Vengono recuperati con un matching diretto senza post elaborazioni dalle tabelle che costituiscono il database.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p02_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Utilizzano i database spaziali gli utenti commerciali, perchè è importante localizzare i servizi per vicinanza o geolocalizzati che sulla base della posizione geografica all'interno della città di un utente attivano suggerimenti di prodotti o mandano indicazioni per attirarlo ai centri commerciali e punti di vendita più vicini.
+
+Altre applicazioni servono per mostrare la distribuzione delle agenzie e dei punti di vendita sul territorio in maniera visiva, in maniera grafica, in maniera intuitiva e molto pratica.
+
+Sono utilizzati anche in ambito scientifico, basti pensare a un'applicazione sismologica o per un'applicazione geologica per mostrare modellazioni del terreno, immagini telerilevate, prese da aereo o da satellite per vedere la conformazione o la localizzazione di certe aree o di certe morfologie sul terreno.
+
+Gli utenti web che si organizzano le vacanze, si organizzano un viaggio, si collegano ad applicazioni che permettono di recuperare su una carta geografica la loro destinazione turistica e pianificare il loro viaggio, vedere il percorso,  raccogliere tutte le informazioni turistiche, stradali o orografiche che possono interessarli nel loro percorso.
+
+Spunto di riflessione: presentate un insieme di dati che possano essere gestiti con un database relazionale, organizzati, memorizzati in un database relazionale e gestiti quindi un database management system relazionale. Presentate poi un insieme di dati che invece possano essere gestiti con un sistema per la gestione di basi di dati spaziali SDBMS.
+
+\section{Tipi di dati spaziali}
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p02_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+I tipi di dati spaziali sono diversi. Il primo tipo che prenderemo in considerazione sono i dati vettoriali.
+
+Sono diversi dai dati relazionali o tabellari perchè servono per esprimere forme geometriche o topologiche, entità che ci servono per costruire il nostro spazio geografico, quindi punti, linee o poligoni.
+
+Abbiamo bisogno da una parte di una loro descrizione morfologica e dall'altra parte avremo bisogno di poter memorizzare anche i parametri dimensionali o descrittivi a seconda del valore simbolico che associamo a queste figure.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+I dati vettoriali. A ogni entità di un dato vettoriale vengono associati degli attributi che sono organizzati in tabelle. 
+Sono attributi che caratterizzano questi dati dal punto di vista dimensionale.
+
+Abbiamo diversi tipi di dati vettoriali a seconda della forma che andiamo a rappresentare.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Abbiamo dati vettoriali che rappresenteranno punti, di conseguenza trascurano la dimensione e sono spesso utilizzati come point of interest, punti di interesse per indicare locazione di elementi architettonici o stringhe di testo.
+
+Sono punti che vengono mostrati sulla carta non tanto come figura geometrica, entità con dimensione nulla, ma per localizzare, per indicare un punto, per indicare delle coordinate in cui è posto un monumento, un elemento architettonico, una locazione oppure semplicemente per contenere un commento, un'indicazione testuale.
+
+Come abbiamo detto tutte le entità gestite da un dbms, quindi un sistema per la gestione di basi di dati spaziali, è associato a coordinate.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un altro tipo di dato vettoriali sono le linee, elementi monodimensionali, avremo memorizzata la forma e i dati dimensionali congruenti con il modello utilizzato per la loro morfologia.
+
+Sono utilizzati per rappresentare elementi geografici quali strade, corsi d'acqua o percorsi, strade, le vie, le mappe, le mappe cittadine sono costituiti attraverso linee; con le linee vengono rappresentate tutte le entità geografiche che possono ridursi a un elemento monodimensionale;  questo dipenderà anche dal livello di ingrandimento.
+
+Una strada, un fiume, lo posso rappresentare come una linea quando il livello di ingrandimento è  sufficientemente ridotto da permettere di rappresentare un fiume o una strada come una linea.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Seguono ovviamente i poligoni, elementi bidimensionali che costituiscono il bordo di un'area, il confine di un'area.
+Sono utilizzati per circoscrivere, per individuare delle aree geografiche quali confini urbani piuttosto che laghi, parchi, boschi, piantagioni, tutte le aree bidimensionali, tutte le entità bidimensionali.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il tipo di dato successivo è il tipo di dati raster, noti anche come dati a griglia.
+Rappresentano in genere delle superfici, sono infatti immagini che spesso vengono acquisite come fotografie aeree o carte tecniche.
+Sono le immagini costituite da elementi chiamati pixel, picture element.
+Originariamente sono matrici numeriche in cui ogni numero rappresenta una caratteristica fisica della scena che è stata ripresa.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p03_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vi sono diversi tipi di dati raster, di immagini raster, i dati o immagini tematici, i dati spettrali o i dati pittoriali.
+
+%15:54
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il primo tipo sono dati raster tematici che sono dati prodotti in accordo con due modelli, il digital elevation model di DEM e il digital terrain model DTM.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 60 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Il primo modello, il digital elevation model DEM è un modello digitale in tre dimensioni che rappresenta una superficie del terreno.
+È prodotto utilizzando dati di altezza e mostra oggetti sul terreno come la vegetazione edifici o altro.
+
+Noi dobbiamo considerare che le immagini geografiche vengono spesso costituite a partire da un'immagine telerilevata, un'immagine da aereo, una fotografia o una ripresa aerea, una fotografia o una ripresa effettuata via satellite; poi vengono elaborate o per attualizzare dei modelli oppure per evidenziare delle caratteristiche, quindi trattare le immagini per evidenziare solo quegli elementi, quei pixel che rappresentano le entità che ci interessano.
+
+Potranno emergere, essere enfatizzati, colorati o manifestati edifici piuttosto che vegetazione, piuttosto che su una carta stradale evidenziare le strade, i percorsi, le aree monodimensionali su cui costruire poi un modello, una rappresentazione vettoriale.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 60, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'altro modello dei dati tematici è il modello digitale del terreno. È un'interpolazione fatta a curve di livello, vengono mostrate delle linee che sono costituite dai punti del terreno che sono posti alla stessa quota.
+Sono immagini che mostrano esclusivamente queste linee che vengono sovrapposte nelle mappe, anche turistiche, orografiche, nelle mappe che utilizziamo per i percorsi in montagna, sovrapposte a mappe del territorio.
+
+Questo modello riproduce l'andamento della superficie geodetica considerando proprio l'andamento di queste curve, considerando la variazione tra una curva e l'altra, il movimento, lo spostamento di queste curve.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 20 20 20, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+
+Nelle slide un'immagine aerea che può essere presa a diversi livelli di ingrandimento che dipendono dal tipo di analisi che si vogliono effettuare.
+In questo caso l'immagine è ancora molto lontana, vengono però visualizzati alberi, case, strade e potranno essere effettuati degli ingrandimenti successivi  per analizzare situazioni di quartieri urbani, per studi urbanistci o vengono molto usati anche in agricoltura per individuare in piantagione zone che possano richiedere un intervento.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 20 20 20, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Un altro tipo di immagini di cui abbiamo parlato sono le immagini a curve di livello, le immagini che vengono prodotte con il digital terrain model.
+Vediamo in questa immagine che ogni linea è accompagnata da un'etichetta che indica la quota rappresentata, vengono poi utilizzate curve disegnate a maggiore o minore densità per rendere conto anche della inclinazione, la variazione di pendenza, quanto ripido sia il terreno.
+
+Queste mappe danno idea del livello, dell'altezza del terreno che cambia, ma anche della verticalità, del gradiente di salita o di discesa del terreno.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 100 20 20, % L B R T
+                    clip]
+                    {images/Lez22_p04_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+L'altro tipo di dato che vogliamo vedere sono i dati raster con alcuni esempi.
+
+I dati raster vengono spesso prodotti da fotografie aeree o sono prodotti con processi di digitalizzazione analoghi.
+Sono strutture di matrici bidimensionali di elementi di immagini, di numeri, pixel che rappresentano la misurazione di un fenomeno fisico, di una grandezza fisica.
+
+Le informazioni geologiche rappresentate sono spesso continue, vengono riprese per esempio immagini che misurano il colore, immagini raster pittoriali, piuttosto che grandezze come la temperatura, l'umidità, la riflessione o altre grandezze fisiche che cambiano gradiente con continuità sul terreno.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=80 40 80 40, % L B R T
+                    clip]
+                    {images/Lez22_p05_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Questo è un esempio di un'immagine raster, un'immagine digitale, un'immagine a pixel che è stata elaborata per mostrare con colori che evidenzino maggiormente il contrasto nelle variazioni della grandezza fisica che è stata rilevata.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 20 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p05_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Altro esempio di immagine raster sono le immagini pittoriali e la grandezza che è stata misurata è il colore, in questo vengono evidenziate le zone d'acqua, le zone di vegetazione, le zone verdi e le zone di terreno.
+
+Possono anche essere sovrapposte altre caratteristiche fisiche o tratte dalla stessa caratteristica pittoriale, dalla luminosità possono essere evidenziate zone d'ombra che indicano salita o discesa oppure la posizione della luminosità o come nel caso zone di ghiacciaio.
+
+Spunto di riflessione: per ogni tipo di dato presentato recuperate un'immagine.
+
+\section{Sorgenti di dati spaziali} %26:20
+
+Due problemi sono particolari di questi sistemi di gestione di dati spaziali, il primo è quello delle fonti, questi dati provengono da fonti differenti che possono essere le fonti di produzione delle immagini oppure possono essere le fonti di elaborazione, fonti che producono i modelli o producono immagini o rappresentazioni dei modelli a partire dei dati originali, fonti che li producono delle elaborazioni evidenziando delle parti piuttosto che altre, fonti che integrano immagini o producono altri tipi di immagini ma anche fonti che ci possono dare informazioni geolocalizzate ma non di tipo pittoriale, non di tipo rappresentativo del territorio, quali ad esempio le mappe dei ristoranti di una città, le mappe dei negozi, mappe di posizionamento degli utenti per potergli mandare il messaggio nel momento in cui arriva nei pressi del punto di vendita considerato.
+
+Mappe che mostrino o delle indicazioni in un dato punto oppure mostrino un'immagine, un'icona che ci ricordi il monumento, l'oggetto, l'entità che si trova in quel posto o che ci deve ricordare qualcosa legato a quelle coordinate.
+
+Questi sono dati che hanno una provenienza diversa e ci avanzeranno delle richieste diverse per la gestione, per l'ottenimento, per la condivisione di questi dati.
+Un problema di questa varietà di fonti, di sorgenti, di dati, di produzione di dati, si porta dietro un altro problema che è quello del tipo di dato.
+
+Il tipo di dato che costituisce un'immagine, una foto, è diverso dal tipo di dato elaborato che mi evidenzia, per esempio, una zona edificata, come l'edificio singolo, piuttosto che un campo coltivato, piuttosto che i fiumi, piuttosto che distingua una struttura lineare come una strada carreggabile da una strada non carreggabile o che mi permetta di distinguere tra strade carreggibile piuttosto che sentieri, piuttosto che percorsi, linee che sembrano strade carreggibili ma non sono percorribili, non sono ancora state esplorate.
+
+Verranno rappresentati, descritti, misurati degli attributi differenti.
+Questo implica che possono essere svolte su questi dati operazioni differenti.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 100 40 60, % L B R T
+                    clip]
+                    {images/Lez22_p05_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+In questo tipo di dati è necessario gestire una grande quantità di dati che sono differenti e di provenienza diverse.
+I dati sono una delle caratteristiche di questi sistemi, questi sistemi nelle loro elaborazioni  trattano grandi quantità di dati.
+
+Le entità vengono rappresentate da notevoli quantità di dati sia per la loro rappresentazione, per rappresentare un'area poligonale che deve indicarci un quartiere urbano piuttosto che un'area coltivata piuttosto che un lago e ci servirà almeno una sequenza di punti per rappresentarlo se non l'insieme dei punti che sono contenuti in questa grandezza; in più avremo bisogno anche di poter memorizzare le dimensioni.
+
+Noi possiamo riconoscere un oggetto, crearne la rappresentazione morfologica a un livello di di ingrandimento che ci permetta un'elaborazione abbastanza efficiente, veloce, ma le misurazioni può darsi che le potremmo fare su scala differente utilizzando delle immagini più ricche di punti, più pesanti, che richiedono una elaborazione di una maggiore quantità di dati.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 80 40 60, % L B R T
+                    clip]
+                    {images/Lez22_p05_fig_06}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+I dati sono spesso provenienti da fonti differenti, sono condivisi gratuitamente oppure sono condivisi integralmente o parzialmente come servizio quindi in parte vengono offerti gratuitamente, altri invece verranno offerti come servizio a pagamento.
+
+La differenza di sorgente porta come conseguenza anche la differenza di tipi di formati in cui questi dati possono essere memorizzati.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 20 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p06_fig_01}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamo ora un'immagine sintetica che ci dia l'idea di come è costituita una mappa intera, una mappa geografica che consultiamo con la varietà di informazione che siamo abituati a cercare.
+
+Questo tipo di immagini vengono chiamati progetti e sono costituiti da più livelli.
+
+Ogni livello rappresenta una determinata entità, ci può essere un livello che rappresenta le mappe stradali in cui verranno rappresentate solo le linee che sono state selezionate da un'immagine satellitare piuttosto che aerea che rappresentano le strade.
+
+I fiumi avranno una morfologia simile ma a un certo livello di risoluzione verranno pure individuati, ma saranno rappresentati a un livello di fiumi, a un livello canali, ma i livelli che compongono il progetto integrato sono omogenei, quindi rappresenteranno le mappe stradali, i fiumi, eventualmente gli edifici, la vegetazione.
+
+Possiamo avere dei livelli che rappresentino anche la posizione di monumenti, la posizione di parchi percorribili o all'interno dei parchi i percorsi che possono essere seguiti dai turisti, possono anche essere integrati livelli di rappresentazione spaziale, geografica, artificiali per accrescere le mappe costruite a partire dalle mappe originali, dalle mappe telerilevate, livelli turistici costruiti ad hoc.
+
+La gestione integrata di queste mappe permette la costruzione delle mappe che vediamo all'ultimo livello quali insieme integrato di dati spaziali.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=20 40 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p06_fig_02}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Quali possono essere, ad esempio, le fonti dei dati spaziali?
+
+Dal punto di vista tecnologico, questi dati possono essere prodotti da un processo di digitalizzazione, quale processo di produzione di dati in forma numerica.
+
+Possono provenire da immagini via satellite piuttosto che prese dagli apparecchi per il Global Positioning System, per la localizzazione telefonica satellitare, piuttosto che manuali, piuttosto che esito dell'applicazione di modelli, del terreno o del territorio, per rappresentazioni politiche del territorio che rendano conto dei confini comunali piuttosto che dei confini dei terreni, piuttosto che di rappresentazioni grafiche di accordi commerciali piuttosto che notarili piuttosto che legali.
+
+La provenienza è diversa può essere pubblica, da istituzioni, piuttosto che privati, piuttosto che da servizi di rete.
+
+Tutti consultiamo frequentemente le mappe di Google o utilizziamo i servizi d'accesso che vengono forniti dal sistema Google per costruirci nostre applicazioni o per integrare i nostri sistemi con i dati offerti da Google.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 40 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p06_fig_03}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Vediamo uno schema di sintesi delle provenienze dei dati spaziali.
+
+Possono provenire da satellite piuttosto che da localizzazione GPS di mezzi mobili piuttosto che non attraverso apparecchi di acquisizione piuttosto che da internet attraverso collegamenti con i pc o altri device mobili.
+
+Tutti questi dati hanno un loro formato, un loro tipo, differente e una provenienza di organizzazione erogante, provider, differente, quindi sono sottoposti a regole di gestione differente.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 20 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p06_fig_04}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+Mostriamo una mappa di Google che mostra la sovrapposizione di tre livelli, un'immagine via satellite con sovrapposto, un percorso della statale che da una capitale va a un paese e la evidenza di due punti sovrapposti, etichette che indicano commento a aree boschive.
+
+\FloatBarrier
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.50\textwidth,
+                    trim=40 20 40 40, % L B R T
+                    clip]
+                    {images/Lez22_p06_fig_05}
+  % \caption{Sommario}
+  % \label{fig:Lez15_p06_fig_02}
+\end{figure}
+\FloatBarrier
+\noindent
+
+La stessa area viene rappresentata in forma diversa in cui sono evidenziate le stesse aree boschive ma con contorni, quindi con rappresentazioni differenti anche alla strada con etichette che mostrano il loro percorso e i nomi delle strade.
+
+Spunto di riflessione: scegliete una località o un'area e individuate almeno tre immagini di produzione e provenienza diversa, indicatele la provenienza.
